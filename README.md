@@ -1,243 +1,95 @@
-# 👋 Hi, I'm Devaprasath K
+# Devaprasath K.
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F2027,50:203A43,100:2C5364&amp;height=180&amp;section=header&amp;text=Devaprasath%20K&amp;fontSize=42&amp;fontColor=FFFFFF&amp;animation=fadeIn&amp;fontAlignY=35" alt="Devaprasath K Header" />
-</p>
+**AI Engineering · Full-Stack AI Development · Agentic AI Engineering**
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=21&amp;duration=3000&amp;pause=1000&amp;color=00D9FF&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=AI+%26+Data+Science+Student;Python+Developer;AI%2FML+Enthusiast;Tech+Enthusiast" alt="Typing SVG" />
-  </a>
-</p>
+> Building intelligent systems. Exploring what's next.
 
-<p align="center">
-  <a href="mailto:devaprasathkanagaraj28@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" />
-  </a>
-  <a href="https://www.linkedin.com/in/devaprasath-k-a5079332b/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://leetcode.com/u/Devaprasath_28/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&amp;logo=leetcode&amp;logoColor=black" alt="LeetCode" />
-  </a>
-  <a href="https://www.hackerrank.com/profile/devaprasathkana1">
-    <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&amp;logo=hackerrank&amp;logoColor=white" alt="HackerRank" />
-  </a>
-  <a href="https://www.geeksforgeeks.org/profile/devaprasathkq83p">
-    <img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&amp;logo=geeksforgeeks&amp;logoColor=white" alt="GeeksforGeeks" />
-  </a>
-  <a href="https://x.com/devaprasath28">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="X" />
-  </a>
-</p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-2353D1?style=flat-square&logo=vercel&logoColor=white)](https://devaprasath-k.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-2353D1?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/devaprasath-k-a5079332b/)
+[![Resume](https://img.shields.io/badge/Resume-2353D1?style=flat-square)](https://devaprasath-k.vercel.app/resume)
+[![Email](https://img.shields.io/badge/Email-2353D1?style=flat-square&logo=gmail&logoColor=white)](mailto:devaprasathkanagaraj28@gmail.com)
 
----
+## About
 
-## 👨‍💻 About Me
+I'm **Devaprasath K.**, a B.Tech Artificial Intelligence and Data Science undergraduate at **Mahendra Engineering College**, Namakkal, Tamil Nadu, India (2024–2028).
 
-I'm a **B.Tech Artificial Intelligence and Data Science student** with a strong interest in building practical solutions using **Python, Artificial Intelligence, Machine Learning, and Data Science**.
+I build AI-powered applications and intelligent systems at the intersection of machine learning, generative AI, data intelligence and full-stack engineering. My work connects data preparation, model development, evaluation, backend services and application interfaces.
 
-I enjoy understanding how intelligent systems work, solving programming problems, exploring new technologies, and continuously improving my technical skills.
+I'm particularly interested in advancing toward reliable, adaptive and agentic AI systems, with an emphasis on practical implementation, explainability and verifiable results.
 
-- 🎓 B.Tech Artificial Intelligence and Data Science
-- 🐍 Python Developer
-- 🤖 AI / ML Enthusiast
-- 📊 Data Science and Analytics Learner
-- 💡 Tech Enthusiast
-- 🧠 Interested in intelligent and data-driven systems
-- 🔍 Focused on continuous learning and problem solving
+## Selected engineering projects
 
----
+| Project | Engineering focus | Links |
+| :--- | :--- | :--- |
+| **ResearchMind AI** | Scientific research intelligence, paper analysis, semantic retrieval, RAG and research critique workflows. | [Code](https://github.com/devaprasathk28-dot/Researchmind_ai) · [Case study](https://devaprasath-k.vercel.app/projects/researchmind-ai) |
+| **DataInsight AI** | Dataset readiness, data quality diagnostics, explainable machine learning and model lifecycle governance. | [Code](https://github.com/devaprasathk28-dot/DataInsight-AI) · [Case study](https://devaprasath-k.vercel.app/projects/datainsight-ai) |
+| **MailGuard AI** | Email security intelligence, spam classification, suspicious URL analysis and sender identity checks. | [Code](https://github.com/devaprasathk28-dot/MAILGUARD-AI) · [Case study](https://devaprasath-k.vercel.app/projects/mailguard-ai) |
+| **AI-TriboTwin** | Scientific machine learning for tribological property analysis of ceramic-filler-reinforced glass-fibre composites. | [Code](https://github.com/devaprasathk28-dot/AI-Tribo-Twin) · [Case study](https://devaprasath-k.vercel.app/projects/ai-tribotwin) |
+| **Cognitive AI** | On-device desktop application for cognitive fatigue analysis, usage monitoring and digital wellbeing. | [Code](https://github.com/devaprasathk28-dot/Cognitive-AI-Cognitive-Fatigue-Wellbeing-OS) · [Case study](https://devaprasath-k.vercel.app/projects/cognitive-ai) |
+| **TRUSTLOOP** · Team project | IoT sensor reliability and uncertainty-aware decision support using ESP32, DS18B20 and MQTT. | [Code](https://github.com/devaprasathk28-dot/TRUSTLOOP) · [Case study](https://devaprasath-k.vercel.app/projects/trustloop) |
 
-## 🎓 Education
+### Additional applications
 
-**B.Tech — Artificial Intelligence and Data Science**
+- **[ALPHAHUNT AI](https://github.com/devaprasathk28-dot/Stock_Prediction)** — GenAI-assisted financial market intelligence and signal analysis; hackathon project. [Case study](https://devaprasath-k.vercel.app/projects/alphahunt-ai)
+- **[Financial Intelligence Platform](https://github.com/devaprasathk28-dot/financial-intelligence-platform)** — Historical financial analytics and decision support. [Case study](https://devaprasath-k.vercel.app/projects/financial-intelligence-platform)
+- **[CINIVERSE](https://github.com/devaprasathk28-dot/Movie-recomender)** — Content-based movie recommendations using TF-IDF and cosine similarity. [Case study](https://devaprasath-k.vercel.app/projects/ciniverse) · [Live demo](https://cineverse-recomender.vercel.app)
 
-**Mahendra Engineering College (Autonomous), Namakkal**
+[Explore all nine portfolio case studies →](https://devaprasath-k.vercel.app/projects)
 
-Focused areas include:
+## Technical expertise
 
-`Artificial Intelligence` · `Machine Learning` · `Data Science` · `Programming` · `Data Structures` · `Databases` · `Statistics`
+Technologies and methods I work with across projects, academic study and practical experimentation:
 
----
+| Domain | Technologies and methods |
+| :--- | :--- |
+| Programming | Python, TypeScript, JavaScript, Java, C++, SQL |
+| Machine learning | scikit-learn, XGBoost, classification, regression, NLP, feature engineering, model evaluation, SHAP |
+| Generative AI | LLM integration, RAG, semantic retrieval, Sentence Transformers, Hugging Face Transformers |
+| Backend engineering | FastAPI, Flask, REST APIs, Pydantic, SQLAlchemy |
+| Frontend engineering | React, Next.js, Vite, Tailwind CSS, HTML, CSS |
+| Data and storage | Pandas, NumPy, SciPy, PostgreSQL, SQLite, ChromaDB |
+| Analytics and visualization | Plotly, Matplotlib, Power BI |
+| Desktop development | PyQt6, Electron |
+| IoT and intelligent systems | ESP32, DS18B20, MQTT |
+| Development workflows | Git, GitHub, Docker, VS Code, Jupyter, Google Colab |
 
-## 🛠️ Technical Skills
+[View detailed technical expertise →](https://devaprasath-k.vercel.app/expertise)
 
-### 💻 Programming
+## Engineering experience
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white" alt="SQL" />
-</p>
+| Organization | Role | Period |
+| :--- | :--- | :--- |
+| Saiket Systems | Python Development Intern | Mar – Apr 2026 |
+| Algonive | Machine Learning Intern | Mar – Jun 2026 |
+| New Technology Career Solutions | Deep Learning Intern | Jun – Jul 2026 |
 
-### 🤖 AI / Machine Learning
+[Experience details →](https://devaprasath-k.vercel.app/experience)
 
-<p>
-  <img src="https://img.shields.io/badge/Machine%20Learning-102A43?style=for-the-badge" alt="Machine Learning" />
-  <img src="https://img.shields.io/badge/Deep%20Learning-16324F?style=for-the-badge" alt="Deep Learning" />
-  <img src="https://img.shields.io/badge/NLP-1F4E5F?style=for-the-badge" alt="NLP" />
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&amp;logo=scikit-learn&amp;logoColor=white" alt="Scikit-learn" />
-</p>
+## Achievements and credentials
 
-### 📊 Data Science
+- **ET GenAI Hackathon 2026** — Semi-finalist (ALPHAHUNT AI).
+- **PALS Faculty–Student Development Programme** — Certificate of Merit.
+- **CodeFest '26 — Vista** — Certificate of Participation (Outstanding Performance).
+- Selected learning credentials include IBM Machine Learning with Python, IBM SkillsBuild AI/ML learning, Red Hat RH104, HackerRank Python (Basic) and Gemini Certified Student.
 
-<p>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&amp;logo=numpy&amp;logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&amp;logo=pandas&amp;logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&amp;logo=matplotlib&amp;logoColor=white" alt="Matplotlib" />
-  <img src="https://img.shields.io/badge/Data%20Analysis-1E3A5F?style=for-the-badge" alt="Data Analysis" />
-  <img src="https://img.shields.io/badge/Statistics%20%26%20Probability-234E70?style=for-the-badge" alt="Statistics and Probability" />
-</p>
+[Achievements](https://devaprasath-k.vercel.app/achievements) · [Certifications](https://devaprasath-k.vercel.app/certifications) · [Credly](https://www.credly.com/users/devaprasath-k.f01f6d3d)
 
-### 🌐 Web and Application Development
+## Current engineering direction
 
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&amp;logo=css3&amp;logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&amp;logo=flask&amp;logoColor=white" alt="Flask" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&amp;logo=streamlit&amp;logoColor=white" alt="Streamlit" />
-</p>
+My focus is on progressing from standalone AI applications toward reliable intelligent systems:
 
-### 🗄️ Databases
+- Retrieval quality, grounding and evaluation for LLM-powered applications.
+- Agentic AI workflows, tool integration, orchestration and verification.
+- Explainable machine learning, uncertainty-aware decisions and data quality.
+- Connecting models with structured APIs, persistent data and usable interfaces.
 
-<p>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&amp;logo=mysql&amp;logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&amp;logo=mongodb&amp;logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white" alt="SQL" />
-</p>
+I value reproducible experiments, clear documentation, honest evaluation and maintainable implementation.
 
-### 🔧 Development Tools
+## Connect
 
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&amp;logo=visualstudiocode&amp;logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&amp;logo=googlecolab&amp;logoColor=black" alt="Google Colab" />
-  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&amp;logo=microsoftazure&amp;logoColor=white" alt="Microsoft Azure" />
-</p>
+I'm open to AI/ML internships, research-oriented projects, open-source contributions and technical collaboration.
 
----
+**[Portfolio](https://devaprasath-k.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/devaprasath-k-a5079332b/) · [Email](mailto:devaprasathkanagaraj28@gmail.com) · [X](https://x.com/devaprasath28)**
 
-## 🧠 AI Tools and Generative AI
+[LeetCode](https://leetcode.com/u/Devaprasath_28/) · [HackerRank](https://www.hackerrank.com/profile/devaprasathkana1) · [GeeksforGeeks](https://www.geeksforgeeks.org/profile/devaprasathkq83p) · [Kaggle](https://www.kaggle.com/devaprasath28k) · [Credly](https://www.credly.com/users/devaprasath-k.f01f6d3d)
 
-<p>
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&amp;logo=openai&amp;logoColor=white" alt="OpenAI" />
-  <img src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&amp;logo=googlegemini&amp;logoColor=white" alt="Google Gemini" />
-  <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge&amp;logo=groq&amp;logoColor=white" alt="Groq" />
-  <img src="https://img.shields.io/badge/Llama-0467DF?style=for-the-badge&amp;logo=meta&amp;logoColor=white" alt="Llama" />
-</p>
-
-Areas of interest:
-
-- Generative AI
-- Prompt Engineering
-- Large Language Models
-- AI-assisted Workflows
-- Natural Language Processing
-- Responsible AI
-- AI Application Development
-
----
-
-## 📈 Problem Solving
-
-I actively work on strengthening my programming and problem-solving fundamentals through:
-
-- Data Structures and Algorithms
-- Algorithmic Thinking
-- Logical Problem Solving
-- Debugging
-- Code Optimization
-- Competitive Programming
-- SQL Problem Solving
-
-<p align="center">
-  <a href="https://leetcode.com/u/Devaprasath_28/">
-    <img src="https://img.shields.io/badge/LeetCode-Practice-FFA116?style=for-the-badge&amp;logo=leetcode&amp;logoColor=black" alt="LeetCode Practice" />
-  </a>
-  <a href="https://www.hackerrank.com/profile/devaprasathkana1">
-    <img src="https://img.shields.io/badge/HackerRank-Practice-2EC866?style=for-the-badge&amp;logo=hackerrank&amp;logoColor=white" alt="HackerRank Practice" />
-  </a>
-</p>
-
----
-
-## 📚 Certifications and Learning
-
-- 🏆 IBM Machine Learning with Python
-- 🤖 IBM SkillsBuild AI / ML Learning
-- 🐧 Red Hat Linux Fundamentals — RH104
-- 🐍 HackerRank Python Basic
-- 💻 GeeksforGeeks Learning and Certification
-- 🍃 MongoDB Basics for Students
-- ✨ Gemini Certified Student
-
----
-
-## 🌱 Currently Learning
-
-```text
-Advanced Python
-      ↓
-Machine Learning
-      ↓
-Deep Learning
-      ↓
-Generative AI
-      ↓
-Data Science
-      ↓
-AI-powered Applications
-```
-
-I'm continuously improving my understanding of **AI/ML concepts, Python development, data analysis, databases, software development, and modern AI tools**.
-
----
-
-## 🎯 Career Direction
-
-My long-term goal is to grow into a strong **AI/ML and software development professional**, combining programming, data, machine learning, and modern AI technologies to build useful and reliable solutions.
-
-> **Learn → Build → Experiment → Improve → Repeat**
-
----
-
-
-## 🤝 Let's Connect
-
-<p align="center">
-  <b>Always open to learning, collaboration, and new opportunities.</b>
-</p>
-
-<p align="center">
-  <a href="mailto:devaprasathkanagaraj28@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" />
-  </a>
-  <a href="https://www.linkedin.com/in/devaprasath-k-a5079332b/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/devaprasathk28-dot">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://x.com/devaprasath28">
-    <img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="X" />
-  </a>
-</p>
-
-<p align="center">
-  <i>Building knowledge today. Creating intelligent solutions tomorrow.</i>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=devaprasathk28-dot&amp;style=flat-square&amp;color=0E75B6&amp;label=PROFILE+VIEWS" alt="Profile Views" />
-</p>
-
-<br>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F2027,50:203A43,100:2C5364&amp;height=160&amp;section=footer&amp;text=Keep%20Learning%20%7C%20Keep%20Building&amp;fontSize=22&amp;fontColor=FFFFFF&amp;animation=fadeIn&amp;fontAlignY=65" alt="Keep Learning Keep Building" />
-</p>
