@@ -1,4 +1,4 @@
-[![Devaprasath K. — AI Engineering and Full-Stack AI Development](assets/dk.svg)](https://devaprasath-k.vercel.app/)
+[![Devaprasath K. — AI Engineering and Full-Stack AI Development](./dk.svg)](https://devaprasath-k.vercel.app/)
 
 **[Portfolio](https://devaprasath-k.vercel.app/)**　 /　 [Résumé](https://devaprasath-k.vercel.app/resume)　 /　 [LinkedIn](https://www.linkedin.com/in/devaprasath-k-a5079332b/)　 /　 [Email](mailto:devaprasathkanagaraj28@gmail.com)
 
